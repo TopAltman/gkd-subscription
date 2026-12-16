@@ -1,10 +1,10 @@
 // 本文件由 scripts/rules-aggregator/aggregate.mjs 自动生成，请勿手工编辑。
-// 生成时间: 2026-12-16T01:25:18.053Z
-// version: 142
+// 生成时间: 2026-12-16T07:10:42.357Z
+// version: 143
 {
   id: 90210,
   name: '跳开屏广告 · 自动聚合订阅',
-  version: 142,
+  version: 143,
   author: 'auto-aggregator',
   updateUrl: 'https://topaltman.github.io/gkd-subscription/gkd.json5',
   checkUpdateUrl: 'https://topaltman.github.io/gkd-subscription/gkd.version.json5',
